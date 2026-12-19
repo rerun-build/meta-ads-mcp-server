@@ -483,6 +483,17 @@ Inputs:
 - `budget_value_type` — `ABSOLUTE` (cents in account currency) or `MULTIPLIER` (e.g., `2` doubles the budget)
 - `time_start`, `time_end` *(Unix timestamps in seconds)* — `time_end > time_start`
 
+### Pixels and Datasets
+
+| Tool | Type | Description |
+|------|------|-------------|
+| `meta_ads_list_ad_account_pixels` | 🔍 | List the Pixels (datasets) of an ad account, with when each last fired (`/act_X/adspixels`) |
+| `meta_ads_get_pixel` | 🔍 | Read one Pixel: owner, last event, automatic advanced matching, first-party cookie |
+| `meta_ads_get_pixel_stats` | 🔍 | Count a Pixel's events by event, source (browser vs Conversions API), match keys and more (`/{pixel}/stats`, last 7 days) |
+| `meta_ads_get_dataset_quality` | 🔍 | Event Match Quality, match key coverage, deduplication keys, event coverage and freshness of Conversions API events (`/dataset_quality`) |
+
+A dataset ID is the Pixel ID. The token needs `ads_read` and access to the dataset ("Use events dataset" in Business settings).
+
 ### Activities
 
 | Tool | Type | Description |

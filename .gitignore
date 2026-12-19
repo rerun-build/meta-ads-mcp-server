@@ -1,8 +1,7 @@
 # Dependencies
 node_modules/
 
-# Build output
-dist/
+# Build output: committed, so an install from git needs no build
 
 # Environment variables
 .env
